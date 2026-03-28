@@ -1,0 +1,42 @@
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 56px;
+  bottom: 0;
+  background-color: white;
+  width: 72px;
+  padding-top: 4px;
+  z-index: 200;
+}
+
+.sidebar-link img {
+  height: 24px;
+}
+
+.sidebar-link {
+  font-size: 10px;
+  height: 66px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.sidebar-link:hover {
+  background-color: rgb(235, 235, 235);
+}
+
+.tooltip {
+  
+}
+
+.youtube-iocn {
+  height: 24px;
+  cursor: pointer;
+}
+
+.sidebar-link div {
+  font-family: Roboto, Arial;
+  font-size: 
+} 

@@ -1,0 +1,215 @@
+.header {
+  display: flex;
+  height: 65px;
+  border-bottom: 1px solid rgb(222, 222, 222);
+  flex-direction: row;
+  margin-bottom: 20px;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: white;
+  z-index: 9999;
+  clear: both;
+  border: none;
+  
+}
+
+
+.left-section {
+  align-items: center;
+  display: flex;
+  
+}
+
+.hamburger-menu {
+  height: 24px;
+  align-items: center;
+  flex: 1;
+  max-width: 470px;
+  margin-left: 23px;
+  margin-right: 27px;
+}
+
+.youtube-logo {
+  height: 25px;
+}
+
+.middle-section {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  max-height: 470px;
+  margin-left: 60px;
+}
+
+
+.search-bar {
+  font-family: Roboto, Arial;
+  flex: 1;
+  width: 0;
+  min-width: 0;
+  padding-left: 12px;
+  font-size: 16px;
+  webkit-font-smoothing: antialiased;
+  border: 1px solid rgb(204, 204, 204);
+  border-top-left-radius: 2px;
+  border-bottom-left-radius: 2px;
+  box-shadow: inset 0px 1px 2px rgb(238, 238, 238);
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+
+
+.search-bar::focus {
+  outline: 6px solid rgb(99,108,119);
+  outline-offset: -1px;
+}
+
+.search-bar::placeholder {
+  color: rgb(136, 136, 136);
+  font-size: 16px;
+  webkit-font-smoothing: antialiased;
+}
+
+.search-button {
+  height: 35px;
+  width: 40px;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  margin-right: 16px;
+  margin-left: -40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgb(204, 204, 204);
+}
+
+.search-icon {
+  height: 20px;
+  width: 4xp;
+  
+}
+
+.search-button .tooltip,
+.voice-button .tooltip,
+.upload-icon-container .tooltip
+{
+  font-family: Roboto, Arial;
+  position: absolute;
+  background-color: gray;
+  color: white;
+  padding: 4px;
+  border-radius: 2px;
+  font-size: 12px;
+  bottom: -10px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+
+.search-button:hover .tooltip,
+.voice-button:hover .tooltip,
+.upload-icon-container:hover .tooltip{
+  opacity: 1;
+}
+
+.search-button:hover {
+ background-color: rgb(239, 239, 239);
+}
+
+.search-button:active {
+  background-color: rgb(232, 232, 232);
+}
+
+.voice-button {
+  height: 40px;
+  width: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  background-color: rgb(240, 240, 240) ;
+  border-radius: 20px;
+  border: none;
+  
+}
+
+.search-button,.voice-button {
+ 
+}
+
+.voice-icon {
+  height: 24px;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  width: 182px;
+  justify-content: space-between;
+  margin-left: 29px;
+  margin-right: 24px;
+  flex-shrink: 0;
+}
+
+
+
+.upload-icon {
+  height: 32px;
+  cursor: pointer;
+}   
+
+
+
+.notifications-icon {
+  height: 25px;
+  cursor: pointer;
+}
+
+.notifications-icon-container {
+  position: relative;
+}
+
+.notifications-count {
+  background-color: rgb(204, 0, 0);
+  border-radius: 80px;
+  position: absolute;
+  top: -3px;
+  right: -7px;
+  color: white;
+  border: 2px solid white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 10px;
+  padding: 1.5px 5px;
+  pointer-events: none;
+}
+
+.my-profile-icon {
+  height: 46px;
+  cursor: pointer;
+  border-radius: 30px;
+}
+
+.tooltip {
+  font-family: Roboto, Arial;
+  position: absolute;
+  background-color: gray;
+  color: white;
+  padding: 4px;
+  border-radius: 2px;
+  font-size: 12px;
+  bottom: -10px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.tooltip:hover {
+   opacity: 1;
+}
